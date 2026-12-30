@@ -2,6 +2,10 @@
 
 # إدارة علاقات العملاء
 
+
+![مخطط آلية عمل CRM System](docs/portfolio-cover.svg)
+
+
 **الحلول الرقمية 9 | مختبر هندسة البرمجيات**
 
 [النسخة الإنجليزية](README.md) · [الشفرة المصدرية](https://github.com/shakaleita/Customer-relationship-management) · [تحميل المشروع](https://github.com/shakaleita/Customer-relationship-management/archive/refs/heads/main.zip) · [نتائج الاختبارات](https://github.com/shakaleita/Customer-relationship-management/actions)

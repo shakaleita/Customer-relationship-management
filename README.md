@@ -1,5 +1,11 @@
 # Customer Relationship Management
 
+<!-- DS9-discovery -->
+**Customer relationship management (CRM) system in C# — source code, local demo and automated tests.**
+
+Sales pipeline management, deal stages and weighted revenue forecasting in a local CRM demonstration. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **A sales forecast needs controlled stages, not wishful thinking.**
 
